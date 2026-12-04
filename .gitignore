@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Caches
+.cache/
+.pytest_cache/
+huggingface_cache/
+
+# Modeles et fichiers volumineux
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# Logs
+*.log
+slurm-*.out

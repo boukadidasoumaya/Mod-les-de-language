@@ -24,3 +24,5 @@ huggingface_cache/
 # Logs
 *.log
 slurm-*.out
+/TP2/gpt2_weights
+/TP2/sms_spam_collection

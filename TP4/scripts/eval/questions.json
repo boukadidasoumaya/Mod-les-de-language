@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q1",
+    "question": "Quels sont les sujets de PFE proposés ?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q2",
+    "question": "Comment valider une UE ?",
+    "expected_doc_type": "admin_pdf"
+  },
+  {
+    "id": "q3",
+    "question": "What is the date and time of the CSC 8614 final exam?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q4",
+    "question": "What is the deadline for submitting the CSC 8614 lab reports?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q5",
+    "question": "When is the last CSC 8614 session scheduled?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q6",
+    "question": "Quand aura lieu la prochaine session du TOEIC mentionnée dans l'email ?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q7",
+    "question": "What is the registration deadline for the TOEIC session on December 12, 2026?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q8",
+    "question": "Quelles consignes sont données pour préparer la soutenance du micro-projet CSC 5066 ?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q9",
+    "question": "Quels livrables sont attendus pour la soutenance intermédiaire ENV 5001 ?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q10",
+    "question": "À quelles catégories d'élèves s'applique le règlement FISA ?",
+    "expected_doc_type": "admin_pdf"
+  },
+  {
+    "id": "q11",
+    "question": "Les auditeurs libres peuvent-ils obtenir le diplôme d'ingénieur dans le cadre de la FISA ?",
+    "expected_doc_type": "admin_pdf"
+  },
+  {
+    "id": "q12",
+    "question": "When does the academic year start and end according to the FISE regulations?",
+    "expected_doc_type": "admin_pdf"
+  }
+]
